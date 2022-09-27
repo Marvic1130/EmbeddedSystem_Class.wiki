@@ -75,3 +75,49 @@ Are you sure you want to continue connecting(yes/no/[fingerprint])를 물으면 
 비밀번호는 앞에서 설정한 비밀번호를 입력하면 접속이 된다.
 
 ![스크린샷 2022-09-27 오후 1 46 02](https://user-images.githubusercontent.com/63188145/192434670-e155e90a-083c-415b-9219-9cd6f8aef6bb.png)
+
+***
+
+### VNC 활성화
+
+라즈베리 터미널에 `sudo raspi-config` 를 입력한다.
+
+![스크린샷 2022-09-27 오후 4 58 20](https://user-images.githubusercontent.com/63188145/192469933-c102e4db-07f4-42b2-af94-809e80e878f3.png)
+
+3번째 Interface Option을 선택한다.
+
+![스크린샷 2022-09-27 오후 4 59 24](https://user-images.githubusercontent.com/63188145/192470352-840760ca-09d3-43f5-bb65-592baf401ee4.png)
+
+VNC 선택
+
+![스크린샷 2022-09-27 오후 4 59 29](https://user-images.githubusercontent.com/63188145/192470502-c85294e9-d288-4cf9-a559-72c17f7e1ec6.png)
+
+Yes 선택
+
+![스크린샷 2022-09-27 오후 4 59 33](https://user-images.githubusercontent.com/63188145/192470593-75b1683b-7c7f-4c2a-af3a-06730410139b.png)
+
+완료후 finish를 누르면 재부팅을 하게된다.
+
+
+***
+### VNC Veiwer연결
+
+먼저 아래 링크에서 VNC Veiwer를 다운받는다.
+
+https://www.realvnc.com/en/connect/download/viewer/
+
+VNC Veiwer를 실행시킨 후 위에 검색창에 Raspberry pi의 ip를 입력한다.
+
+![스크린샷 2022-09-27 오후 5 13 51](https://user-images.githubusercontent.com/63188145/192471790-2fd5009c-5bbd-4bdc-9304-cf5b04472335.png)
+
+Connect to address or hostname을 클릭하면 VNC연결 password를 입력창이 뜬다.
+(이때 password는 VNC활성화 할 때 입력한 암호를 입력하면 된다.)
+
+![스크린샷 2022-09-27 오후 5 14 00](https://user-images.githubusercontent.com/63188145/192472123-4b943097-20b9-47cf-9f5d-fdb4a5dd3268.png)
+
+password를 입력하면 정상적으로 라즈베리파이에 연결된걸 볼 수 있다.
+
+![스크린샷 2022-09-27 오후 5 14 50](https://user-images.githubusercontent.com/63188145/192472338-1adfd4eb-6030-486f-a17a-8eb899c0c108.png)
+
+
+
