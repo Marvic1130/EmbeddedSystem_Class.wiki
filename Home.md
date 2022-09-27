@@ -1,1 +1,1 @@
-Welcome to the EmbeddedSystem_Class wiki!
+Chapter 1. https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter1-Mac에서-라즈베리-파이-설치하기
