@@ -53,11 +53,18 @@ Raspberry Pi Imager를 다운받았으면 sd카드를 MAC에 삽입한 후 Image
 
 만약 네트워크 연결 준비가 끝났다면 ping을 확인할 수 있다.
 
+이때 `ping: cannot resolve raspberry.local: Unknown host` 이라는 메세지가 뜬다면 `pi@raspberrypi.local`을 라즈베리 파이의 ip로 입력한다.
+ex `ping 192.168.0.xx`
+
+![스크린샷 2022-09-27 오후 1 37 15](https://user-images.githubusercontent.com/63188145/192434545-a3681771-7eb5-4f1d-8c63-491673f5bc35.png)
+
 아래 명령어를 입력하여 ssh연결을 실행한다.
 
 `ssh pi@raspberrypi.local`
 
-Are you sure you want to continue connecting(yes/no)를 물으면 yes를 입력한다.
+Are you sure you want to continue connecting(yes/no/[fingerprint])를 물으면 yes를 입력한다.
+
+![스크린샷 2022-09-27 오후 1 44 03](https://user-images.githubusercontent.com/63188145/192434624-47eeb526-d5d2-4ccc-ad34-a191456afcbf.png)
 
 만약 WARNING이 뜬다면 아래 명령어를 입력한다
 
@@ -66,3 +73,5 @@ Are you sure you want to continue connecting(yes/no)를 물으면 yes를 입력�
 그 다음 다시 `ssh pi@raspberrypi.local` 를 입력하여 접속을 시도한다.
 
 비밀번호는 앞에서 설정한 비밀번호를 입력하면 접속이 된다.
+
+![스크린샷 2022-09-27 오후 1 46 02](https://user-images.githubusercontent.com/63188145/192434670-e155e90a-083c-415b-9219-9cd6f8aef6bb.png)
