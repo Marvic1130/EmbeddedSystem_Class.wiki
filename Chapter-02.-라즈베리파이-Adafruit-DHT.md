@@ -1,9 +1,10 @@
 # 라즈베리파이 Adafruit DHT
 
-## Adafruit DHT란?
+## Adafruit DHT와 DHT센서(온습도 센서)
 
 Adafruit DHT 는 라즈베리파이에서 DHT 온습도 센서를 제어할 수 있게하는 Python 라이브러리 이다.
 
+DHT센서(온습도 센서)는 DHT11 과 DHT22 두가지 종류가 있는데 DHT11은 분해능은 온도 1%, 습도 1%로 정수단위로만 측정이 가능하고, DHT22는 온도 0.1%, 습도 0.1%로 DHT11 보다 분해능이 10배가 차이난다.
 
 ***
 
