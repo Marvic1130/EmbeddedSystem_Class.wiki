@@ -25,7 +25,7 @@ Adafruit DHT를 사용하려면 먼저 라즈베리파이에 파이썬을 설치
 
 `sudo pip3 install adafruit-circuitypython-dht`
 
-위에 명령어로 설치하면 아래 pakage가 설치된다.
+위에 명령어로 설치하면 아래 package가 설치된다.
 
 > Adafruit-Blinka
 
@@ -41,7 +41,7 @@ Adafruit DHT를 사용하려면 먼저 라즈베리파이에 파이썬을 설치
 
 >Adafruit-PureIO
 
-아래 명령어를 사용하면 현재 설치되어있는 Pakage를 볼 수 있다
+아래 명령어를 사용하면 현재 설치되어있는 Package를 볼 수 있다
 
 `pip3 list`
 
@@ -122,5 +122,18 @@ Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
 ***
 
 ### 코드 리뷰
+
+Adafruit_dht를 사용하기위해 Package를 import한다.
+
+`import adafruit_dht`
+
+time 함수를 사용하기 위해 time Package를 import한다.
+
+`import time`
+
+
+
+[Adafruit_CircuitPython_DHT 개발자 GitHub](https://github.com/adafruit/Adafruit_CircuitPython_DHT)
+
 
 
