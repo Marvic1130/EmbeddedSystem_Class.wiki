@@ -35,3 +35,40 @@ Node Red를 설치하기 위해서 먼저 라즈베리파이 라이브러리를 
 
 `Would you like to install the Pi-specific nodes ? [y/N] ?`
 
+그러면 아래와 같은 창이 뜨며 다운로드를 진행한다.
+
+<img width="842" alt="스크린샷 2022-10-05 오후 3 20 31" src="https://user-images.githubusercontent.com/63188145/194518452-907acaf6-831b-4f0e-9566-5111751379e1.png">
+
+다운로드가 완료되면 `node-red` 명령어를 입력하여 Node Red를 실행한다.
+
+<img width="857" alt="스크린샷 2022-10-07 오후 6 16 12" src="https://user-images.githubusercontent.com/63188145/194519109-637cbad4-eb43-45cf-8e71-7424e480face.png">
+
+중간에 `[info] Server now running at http://127.0.0.1:1880/`라는 안내 메세지가 출력되는데 http://127.0.0.1:1880/으로 접속하는것은 라즈베리파이 내부 브라우저를 이용할 때 사용하는 주소이고, 이번 실습에서는 외부 컴퓨터에서 접속하므로 브라우저에 `http://라즈베리파이IP:1880`을 입력하여 라즈베리파이에서 동작하고있는 node red 플로우에 접속한다.
+
+Ex: `http://1920.168.0.45:1880`
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 20 00" src="https://user-images.githubusercontent.com/63188145/194519964-6da3854f-233d-4489-b5f0-ea8c1e16aa9d.png">
+
+
+***
+
+## Node Red에서 온습도값 출력하기
+
+Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설치해야한다.
+
+오른쪽 메뉴버튼을 클릭한후 팔랫트 관리를 누른다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 23 08" src="https://user-images.githubusercontent.com/63188145/194520802-a3e9c7db-6fe3-442e-af06-4331230e55fd.png">
+
+설치 가능한 노드에서 `node-red-contrib-dht-sensor` 설치한다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 25 12" src="https://user-images.githubusercontent.com/63188145/194520990-3331caa8-76cc-447e-aedc-b478bfce299b.png">
+
+메뉴버튼에서 가져오기를 누른다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 28 35" src="https://user-images.githubusercontent.com/63188145/194521712-3f14573a-8215-411c-9dd5-d43754db55fc.png">
+
+[Chapter 05의 flow.json](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2005/flows.json)파일을 복사해서 붙여넣는다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 31 20" src="https://user-images.githubusercontent.com/63188145/194522200-30339818-0b95-4764-9b61-55e7ad909830.png">
+
