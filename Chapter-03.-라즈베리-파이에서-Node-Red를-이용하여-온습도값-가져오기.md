@@ -94,5 +94,28 @@ Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설
 
 <img width="732" alt="스크린샷 2022-10-07 오후 6 44 20" src="https://user-images.githubusercontent.com/63188145/194525135-92c8bd51-32cf-4ea2-9728-0de70641c9ce.png">
 
+***
+
+## 온도와 습도 따로 출력하기
+
+위의 실습을 따라하면 아래와 같이 출력된다.
+
+여기서 payload는 온도, humidity는 습도값인데 이것을 따로 출력해볼 예정이다.
+
+먼저 왼쪽에 디버그 노드를 드래그 엔 드랍한다.
+
+
+debug2 노드를 클릭한 후 대상의 msg.payload를 `msg.humidity`로 변경한다.
+<img width="732" alt="스크린샷 2022-10-07 오후 7 25 47" src="https://user-images.githubusercontent.com/63188145/194532830-51fb64cc-65fb-4ed1-9e8f-dc74c69dcac6.png">
+
+그리고 편의를 위해 노드의 이름을 변경한다. 
+<img width="732" alt="스크린샷 2022-10-07 오후 7 24 07" src="https://user-images.githubusercontent.com/63188145/194532880-1df67041-ee72-44a3-8f1c-56ea9a6dde7a.png">
+
+<img width="732" alt="스크린샷 2022-10-07 오후 7 24 18" src="https://user-images.githubusercontent.com/63188145/194532888-36e4c25a-82fa-41d3-9b2e-eea351f6b768.png">
+
+
+그리고 노드를 연결한 후 배포하고 실행하면 다음과 같은 결과물을 확인할 수 있다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 7 26 50" src="https://user-images.githubusercontent.com/63188145/194532945-302aa679-a79a-41c0-9722-e24361d011a3.png">
 
 
