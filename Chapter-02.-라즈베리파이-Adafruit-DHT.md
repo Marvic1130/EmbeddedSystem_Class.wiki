@@ -60,3 +60,22 @@ Thonny Python IDE를 사용할 때 많은 불편함을 느꼈다.
 
 Reason2
 > 라즈베리파이 내부에서 VSCode를 설치가 가능하지만 Latency가 길어서 사용시에 많은 불편함을 느꼈다.
+
+
+### VSCode에서 라즈베리 파이 SSH연결하기
+
+먼저 VSCode 를 설치한다.
+
+https://code.visualstudio.com
+
+<img width="732" alt="스크린샷 2022-10-07 오후 4 43 40" src="https://user-images.githubusercontent.com/63188145/194499772-7956b2c1-4b10-478c-9e4a-d98e3e7a79a5.png">
+
+VSCode 에서 Extension 탭에서 Remote-SSH를 설치한다.
+
+![스크린샷 2022-10-07 오후 4 06 25](https://user-images.githubusercontent.com/63188145/194500005-75946ca0-0e44-4452-8175-b1905adb62b0.png)
+
+설치가 완료되면 왼쪽에 Remote 탭이 생긴다.
+
+Remote 탭을 누르고 SSH TARGETS(SSH 대상)에서 + 버튼을 누른다.
+
+![스크린샷 2022-10-07 오후 4 03 59](https://user-images.githubusercontent.com/63188145/194500311-eeaa31cd-f1e9-4199-b440-51cf1f2b471e.png)
