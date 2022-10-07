@@ -83,6 +83,15 @@ Remote 탭을 누르고 SSH TARGETS(SSH 대상)에서 + 버튼을 누른다.
 아래의 창에 ssh 계정명@라즈베리파이IP 를 입력한다.
 
 Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
+
 ![스크린샷 2022-10-07 오후 4 06 51](https://user-images.githubusercontent.com/63188145/194501348-a218c3aa-b55b-47be-8c6e-fcd348e13773.png)
 
+라즈베리 ip와 계정이 올바르면 아래와같이 SSH 설정 파일 저장 경로를 물어본다.
  
+![스크린샷 2022-10-07 오후 4 08 02](https://user-images.githubusercontent.com/63188145/194501944-e838f4c6-98f2-46fc-8bc7-b20261e3fb1e.png)
+
+이후 운영체제를 물어보는데 Linux를 선택한다.
+
+연결이 정상적으로 완료되었다면 비밀번호를 입력하는 창이 나온다.
+
+![스크린샷 2022-10-07 오후 4 25 16](https://user-images.githubusercontent.com/63188145/194502192-4c4f3d8f-8aaf-4c19-ad86-69fcf75e6487.png)
