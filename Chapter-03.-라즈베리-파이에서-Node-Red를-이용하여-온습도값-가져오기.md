@@ -68,7 +68,7 @@ Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설
 
 <img width="732" alt="스크린샷 2022-10-07 오후 6 28 35" src="https://user-images.githubusercontent.com/63188145/194521712-3f14573a-8215-411c-9dd5-d43754db55fc.png">
 
-[Chapter 05의 flows.json](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2005/flows.json)파일을 복사해서 붙여넣는다.
+[Chapter 05의 flows1.json](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2005/flows1.json)파일을 복사해서 붙여넣는다.
 
 <img width="732" alt="스크린샷 2022-10-07 오후 6 31 20" src="https://user-images.githubusercontent.com/63188145/194522200-30339818-0b95-4764-9b61-55e7ad909830.png">
 
@@ -112,7 +112,6 @@ debug2 노드를 클릭한 후 대상에 msg.payload를 `msg.humidity`로 변경
 <img width="732" alt="스크린샷 2022-10-07 오후 7 24 07" src="https://user-images.githubusercontent.com/63188145/194532880-1df67041-ee72-44a3-8f1c-56ea9a6dde7a.png">
 
 <img width="732" alt="스크린샷 2022-10-07 오후 7 24 18" src="https://user-images.githubusercontent.com/63188145/194532888-36e4c25a-82fa-41d3-9b2e-eea351f6b768.png">
-
 
 그리고 노드를 연결한 후 배포하고 실행하면 다음과 같은 결과물을 확인할 수 있다.
 
