@@ -104,3 +104,23 @@ Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
 
 ![스크린샷 2022-10-07 오후 4 59 50](https://user-images.githubusercontent.com/63188145/194503259-f31b413d-d7e1-4e3f-821e-78dfd9446d77.png)
 
+
+***
+
+## 라즈베리에서 DHT 사용하기 실습
+
+### VSCode Remote SSH 를 이용하여 라즈베리 내부폴더 열기 및 파일 생성
+
+먼저 위에서 설정한 VSCode Remote SSH 에 접속한다.
+
+접속이 완료되었으면 Explorer 탭에서 폴더 열기 버튼을 누르면 파일 경로를 입력하는 창이 나온다.
+
+![스크린샷 2022-10-07 오후 5 04 31](https://user-images.githubusercontent.com/63188145/194504469-d28260c5-3aaf-4eed-a3b5-bd75a402a5a8.png)
+
+이때 원하는 경로를 입력한 후 파일을 생성한다.
+
+***
+
+### 코드 리뷰
+
+
