@@ -79,3 +79,10 @@ VSCode 에서 Extension 탭에서 Remote-SSH를 설치한다.
 Remote 탭을 누르고 SSH TARGETS(SSH 대상)에서 + 버튼을 누른다.
 
 ![스크린샷 2022-10-07 오후 4 03 59](https://user-images.githubusercontent.com/63188145/194500311-eeaa31cd-f1e9-4199-b440-51cf1f2b471e.png)
+
+아래의 창에 ssh 계정명@라즈베리파이IP 를 입력한다.
+
+Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
+![스크린샷 2022-10-07 오후 4 06 51](https://user-images.githubusercontent.com/63188145/194501348-a218c3aa-b55b-47be-8c6e-fcd348e13773.png)
+
+ 
