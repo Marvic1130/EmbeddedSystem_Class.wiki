@@ -105,7 +105,7 @@ Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설
 먼저 왼쪽에 디버그 노드를 드래그 엔 드랍한다.
 
 
-debug2 노드를 클릭한 후 대상의 msg.payload를 `msg.humidity`로 변경한다.
+debug2 노드를 클릭한 후 대상에 msg.payload를 `msg.humidity`로 변경한다.
 <img width="732" alt="스크린샷 2022-10-07 오후 7 25 47" src="https://user-images.githubusercontent.com/63188145/194532830-51fb64cc-65fb-4ed1-9e8f-dc74c69dcac6.png">
 
 그리고 편의를 위해 노드의 이름을 변경한다. 
