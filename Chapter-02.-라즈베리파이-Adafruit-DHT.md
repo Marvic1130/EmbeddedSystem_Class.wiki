@@ -59,8 +59,13 @@ Reason1
 > 라즈베리파이 내부에서 파이썬 파일을 실행하면 Thonny Python IDE를 사용하여 파일을 열게되는데
 Thonny Python IDE를 사용할 때 많은 불편함을 느꼈다.
 
+<img width="1868" alt="스크린샷 2022-10-04 오후 3 09 10" src="https://user-images.githubusercontent.com/63188145/194513834-3206d0bd-4126-495a-a471-d1f98c1fa6fe.png">
+
 Reason2
 > 라즈베리파이 내부에서 VSCode를 설치가 가능하지만 Latency가 길어서 사용시에 많은 불편함을 느꼈다.
+
+
+
 
 
 ### VSCode에서 라즈베리 파이 SSH연결하기
