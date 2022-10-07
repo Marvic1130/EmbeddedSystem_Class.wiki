@@ -90,5 +90,9 @@ Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설
 
 <img width="710" alt="스크린샷 2022-10-07 오후 6 37 41" src="https://user-images.githubusercontent.com/63188145/194523706-f124b1f7-956a-4532-8289-cfdd6b5352f0.png">
 
+현재 플로우에서는 타임스탬프 inject처리를 실행할때만 값을 가져오는데 타임스탬프 노드를 클릭하여 반복처리를 하면 일정 시간마다 값을 가져올 수 있다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 44 20" src="https://user-images.githubusercontent.com/63188145/194525135-92c8bd51-32cf-4ea2-9728-0de70641c9ce.png">
+
 
 
