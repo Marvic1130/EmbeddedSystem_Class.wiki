@@ -132,8 +132,22 @@ time 함수를 사용하기 위해 time Package를 import한다.
 `import time`
 
 
+Adafruit_dht.DHT11 객체 생성
 
-[Adafruit_CircuitPython_DHT 개발자 GitHub](https://github.com/adafruit/Adafruit_CircuitPython_DHT)
+`dht_device = adafruit_dht.DHT11(4) # 4번 pin 사용`
+
+온습도 값 가져오기
+
+`temperature = dht_device.temperature # 온도값 가져오기`
+
+`humidity = dht_device.humidity # 습도값 가져오기`
+
+전체 코드:
+
+![스크린샷 2022-10-07 오후 5 20 26](https://user-images.githubusercontent.com/63188145/194507297-aa480618-c437-472a-a3a3-cca58892f28d.png)
+
+
+[Adafruit_CircuitPython_DHT GitHub](https://github.com/adafruit/Adafruit_CircuitPython_DHT)
 
 
 
