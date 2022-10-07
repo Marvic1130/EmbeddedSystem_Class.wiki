@@ -144,7 +144,7 @@ Adafruit_dht.DHT11 객체 생성
 
 ***
 
-## [전체 코드:](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2003/main.py)
+## [전체 코드:](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2004/main.py)
 
 ![스크린샷 2022-10-07 오후 5 20 26](https://user-images.githubusercontent.com/63188145/194507297-aa480618-c437-472a-a3a3-cca58892f28d.png)
 
