@@ -1,4 +1,4 @@
-# 라즈베리파이 Adafruit DHT
+# 라즈베리파이 Adafruit DHT (4주차)
 
 ## Adafruit DHT와 DHT센서(온습도 센서)
 
