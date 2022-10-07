@@ -95,3 +95,12 @@ Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
 연결이 정상적으로 완료되었다면 비밀번호를 입력하는 창이 나온다.
 
 ![스크린샷 2022-10-07 오후 4 25 16](https://user-images.githubusercontent.com/63188145/194502192-4c4f3d8f-8aaf-4c19-ad86-69fcf75e6487.png)
+
+비밀번호를 입력하면 자동으로 필요한 프로그램을 설치한다.
+
+설치 완료 후 장치와 연결되었다면 라즈베리파이 Remote SSH 창에서 Extension 탭에 들어가서 Python과 Python Extension Pack을 설치한다.
+
+![스크린샷 2022-10-07 오후 5 00 00](https://user-images.githubusercontent.com/63188145/194503286-b46aa002-1025-4aec-b0f0-4c471c444d91.png)
+
+![스크린샷 2022-10-07 오후 4 59 50](https://user-images.githubusercontent.com/63188145/194503259-f31b413d-d7e1-4e3f-821e-78dfd9446d77.png)
+
