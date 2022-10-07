@@ -120,6 +120,9 @@ Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
 
 DAT는 GPIO 4, VCC 는 5v, GND 는 Ground에 연결한다
 
+***
+
+
 ### VSCode Remote SSH 를 이용하여 라즈베리 내부폴더 열기 및 파일 생성
 
 먼저 위에서 설정한 VSCode Remote SSH 에 접속한다.
