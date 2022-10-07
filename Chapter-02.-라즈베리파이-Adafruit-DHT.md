@@ -41,3 +41,22 @@ Adafruit DHT를 사용하려면 먼저 라즈베리파이에 파이썬을 설치
 
 >Adafruit-PureIO
 
+아래 명령어를 사용하면 현재 설치되어있는 Pakage를 볼 수 있다
+
+`pip3 list`
+
+![스크린샷 2022-10-07 오후 3 43 20](https://user-images.githubusercontent.com/63188145/194484353-7d49f0f9-110a-42ba-b7e2-357c55344280.png)
+
+
+***
+
+## VSCode를 이용하여 라즈베리파이에 SSH로 연결하기
+
+### VSCode에서 SSH를 연결하는 이유
+
+Reason1
+> 라즈베리파이 내부에서 파이썬 파일을 실행하면 Thonny Python IDE를 사용하여 파일을 열게되는데
+Thonny Python IDE를 사용할 때 많은 불편함을 느꼈다.
+
+Reason2
+> 라즈베리파이 내부에서 VSCode를 설치가 가능하지만 Latency가 길어서 사용시에 많은 불편함을 느꼈다.
