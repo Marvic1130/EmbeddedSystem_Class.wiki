@@ -58,8 +58,7 @@ Adafruit DHT를 사용하려면 먼저 라즈베리파이에 파이썬을 설치
 Reason1
 > 라즈베리파이 내부에서 파이썬 파일을 실행하면 Thonny Python IDE를 사용하여 파일을 열게되는데
 Thonny Python IDE를 사용할 때 많은 불편함을 느꼈다.
-
-<img width="1868" alt="스크린샷 2022-10-04 오후 3 09 10" src="https://user-images.githubusercontent.com/63188145/194513834-3206d0bd-4126-495a-a471-d1f98c1fa6fe.png">
+![스크린샷 2022-10-07 오후 5 51 16](https://user-images.githubusercontent.com/63188145/194514121-2aff4203-4972-4e8f-a08c-3c1fb27b9d2a.png)
 
 Reason2
 > 라즈베리파이 내부에서 VSCode를 설치가 가능하지만 Latency가 길어서 사용시에 많은 불편함을 느꼈다.
