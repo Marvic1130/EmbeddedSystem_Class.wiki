@@ -109,6 +109,17 @@ Ex: `ssh pi@192.168.0.45` or `ssh pi@raspberrypi.local`
 
 ## 라즈베리에서 DHT 사용하기 실습
 
+### 라즈베리 파이에 DHT11 연결하기
+
+아래 사진은 라즈베리 파이 pin map이다.
+![68747470733a2f2f63646e2e737061726b66756e2e636f6d2f6173736574732f6c6561726e5f7475746f7269616c732f342f322f342f6865616465725f70696e6f75742e6a7067](https://user-images.githubusercontent.com/63188145/194510395-8bff9f08-cf10-4df1-976e-2324b0bd5bd0.jpeg)
+
+위의 사진을 참고하여 DHT11을 연결한다.
+
+![IMG_0172](https://user-images.githubusercontent.com/63188145/194511578-a9a1a027-25c7-41d0-bf48-9472ba29fe78.jpg)
+
+DAT는 GPIO 4, VCC 는 5v, GND 는 Ground에 연결한다
+
 ### VSCode Remote SSH 를 이용하여 라즈베리 내부폴더 열기 및 파일 생성
 
 먼저 위에서 설정한 VSCode Remote SSH 에 접속한다.
