@@ -72,3 +72,23 @@ Node Red에서 DHT11의 온습도값을 가져오기 위해 DHT 팔랫트를 설
 
 <img width="732" alt="스크린샷 2022-10-07 오후 6 31 20" src="https://user-images.githubusercontent.com/63188145/194522200-30339818-0b95-4764-9b61-55e7ad909830.png">
 
+<img width="732" alt="스크린샷 2022-10-07 오후 6 32 07" src="https://user-images.githubusercontent.com/63188145/194522365-d3781375-5b84-4c42-b131-16c3be39259b.png">
+
+배포하기 버튼을 누른다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 32 44" src="https://user-images.githubusercontent.com/63188145/194522624-a6361185-2175-44eb-b1fb-0ce029de9fa8.png">
+
+타임스탬프 옆에 있는 버튼을 누르고 오른쪽 배포하기 버튼 밑에 있는 디버그 탭을 누르면 결과값을 확인할 수 있다.
+
+<img width="732" alt="스크린샷 2022-10-07 오후 6 35 12" src="https://user-images.githubusercontent.com/63188145/194523690-1ada601e-a226-4617-9cd5-e0a17165349c.png">
+
+만약 값이 둘다 0으로 나온다면 문제는 2가지의 경우가 있다.
+1. Pin numbering 오류
+2. Pin number 오류
+
+위의 문제는 rpi-dht 노드를 클릭해서 수정하면 된다.
+
+<img width="710" alt="스크린샷 2022-10-07 오후 6 37 41" src="https://user-images.githubusercontent.com/63188145/194523706-f124b1f7-956a-4532-8289-cfdd6b5352f0.png">
+
+
+
