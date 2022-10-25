@@ -55,12 +55,34 @@
 
 아래 명령어로 dht11이라는 DB를 utf8로 인코딩하여 생성
 
+`CREATE DATABASE <DB name> CHARACTER SET utf8 collate utf8_general_ci;`
 `CREATE DATABASE dht11 CHARACTER SET utf8 collate utf8_general_ci;`
 
 ![스크린샷 2022-10-25 오후 7 11 30](https://user-images.githubusercontent.com/63188145/197746670-faf89e1c-28c2-4672-9894-3d5454c357f6.png)
 
 위에서 생성한 계정에 권한을 부여한다.
 
+`grant all privileges on <DB name>.* to <user name>;`
+
 `grant all privileges on dht11.* to 'pi'@'localhost';`
 
 ![스크린샷 2022-10-25 오후 7 23 52](https://user-images.githubusercontent.com/63188145/197749259-3bc96bbc-df81-4196-b6da-e3115ae5d6ce.png)
+
+권한 즉시 활성화
+
+`flush privileges`
+
+위에서 생성한 계정으로 DB에 접속하기위해 root접속을 종료하고 재접속한다.
+
+접속 종료:
+`exit;`
+
+`sudo mysql -u pi -p`
+
+![스크린샷 2022-10-25 오후 7 34 57](https://user-images.githubusercontent.com/63188145/197751670-2df403fe-864d-4b91-afb3-8443ede21a39.png)
+
+위에서 만든 DB에 접속
+
+DB 검색:`show databases;`
+
+![스크린샷 2022-10-25 오후 7 48 44](https://user-images.githubusercontent.com/63188145/197754158-cabf0cc9-553d-4f4d-b41d-e175157d311f.png)
