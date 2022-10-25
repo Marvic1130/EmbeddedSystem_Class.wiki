@@ -25,3 +25,6 @@ Ex: Chapter 04 == 4주차 실습 파일
 [라즈베리 파이에서 Node-Red를 이용하여 온습도값 가져오기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-03.-라즈베리-파이에서-Node-Red를-이용하여-온습도값-가져오기)
 
 >코드 파일: [Chapter 05](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Chapter%2005)
+
+### Chapter 3.1 (6주차)
+[라즈베리파이 온습도값 Node Red Dashboard에-출력하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-03.1-라즈베리파이-온습도값-Node-Red-Dashboard에-출력하기)
