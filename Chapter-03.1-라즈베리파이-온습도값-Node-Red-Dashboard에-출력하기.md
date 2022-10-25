@@ -10,7 +10,7 @@ Node Red에서는 우리가 받아온 값을 보기 쉽게 GUI로 만들 수 있
 
 ***
 
-## Node-red-dashboard
+## Node-red-dashboard 설치하고 사용하기
 
 먼저 Node red dashboard를 설치하기위해 팔레트 관리에서 node-red-dashboard 를 검색한 후 설치한다.
 
