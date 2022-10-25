@@ -117,4 +117,4 @@ debug2 노드를 클릭한 후 대상에 msg.payload를 `msg.humidity`로 변경
 
 <img width="732" alt="스크린샷 2022-10-07 오후 7 26 50" src="https://user-images.githubusercontent.com/63188145/194532945-302aa679-a79a-41c0-9722-e24361d011a3.png">
 
-
+[라즈베리파이 온습도값 Node Red Dashboard에 출력하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-3.1-라즈베리파이-온습도값-Node-Red-Dashboard에-출력하기)
