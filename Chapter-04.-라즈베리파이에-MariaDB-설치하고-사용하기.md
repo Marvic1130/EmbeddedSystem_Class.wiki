@@ -107,6 +107,11 @@ dht11에 접속: `use dht11;`
 
 <img width="732" alt="스크린샷 2022-10-25 오후 8 11 52" src="https://user-images.githubusercontent.com/63188145/197758333-447a2cb6-df82-40ac-80f9-8128cc10c1d2.png">
 
+오른쪽 매뉴에서 가져오기를 누른 후Chapter 06의 [flows-2.json](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Chapter%2006/flows-2.json) 파일을 붙여넣는다.
+
+![스크린샷 2022-10-25 오후 8 23 49](https://user-images.githubusercontent.com/63188145/197760386-7eba477a-26ff-4f7d-a15c-75597a8fcd72.png)
+
+그 후 배포 한 후 아래 명령어를 통해 BD 에서 확인 할 수 있다.
 
 `select * from collect_data;`
 
