@@ -91,3 +91,23 @@ dht11에 접속: `use dht11;`
 
 ![스크린샷 2022-10-25 오후 7 50 05](https://user-images.githubusercontent.com/63188145/197754370-3ac93bfd-60bc-4600-83b5-5f46c9289e78.png)
 
+테이블 생성
+
+`CREATE TABLE <tablename>(<field>);
+
+`CREATE TABLE collect_data(sensor varchar(30) not null, collect_time datetime not null, temp_c float, temp_f float, humidity float);`
+
+![스크린샷 2022-10-25 오후 8 00 09](https://user-images.githubusercontent.com/63188145/197756242-f32fc0d1-2fc0-49c0-84a6-55ef463b6671.png)
+
+***
+
+## Node-red와 MariaDB 연결하기
+
+먼저 Node-red에서 mysql 팔랫트를 다운받는다.
+
+<img width="732" alt="스크린샷 2022-10-25 오후 8 11 52" src="https://user-images.githubusercontent.com/63188145/197758333-447a2cb6-df82-40ac-80f9-8128cc10c1d2.png">
+
+
+![스크린샷 2022-10-25 오후 8 09 04](https://user-images.githubusercontent.com/63188145/197757977-f42b6cb5-894b-49ab-9554-7477745e8295.png)
+
+
