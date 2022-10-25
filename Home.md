@@ -30,3 +30,8 @@ Ex: Chapter 04 == 4주차 실습 파일
 [라즈베리파이 온습도값 Node Red Dashboard에-출력하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-03.1-라즈베리파이-온습도값-Node-Red-Dashboard에-출력하기)
 
 >코드 파일: [Chapter 06](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Chapter%2006)
+
+### Chapter 4 (6주차)
+[라즈베리파이에 MariaDB 설치하고 사용하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-04.-라즈베리파이에-MariaDB-설치하고-사용하기)
+
+>코드 파일: [Chapter 06](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Chapter%2006)
