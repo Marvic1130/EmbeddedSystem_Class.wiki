@@ -108,6 +108,8 @@ dht11에 접속: `use dht11;`
 <img width="732" alt="스크린샷 2022-10-25 오후 8 11 52" src="https://user-images.githubusercontent.com/63188145/197758333-447a2cb6-df82-40ac-80f9-8128cc10c1d2.png">
 
 
+`select * from collect_data;`
+
 ![스크린샷 2022-10-25 오후 8 09 04](https://user-images.githubusercontent.com/63188145/197757977-f42b6cb5-894b-49ab-9554-7477745e8295.png)
 
 
