@@ -45,3 +45,15 @@ Node Red에서는 우리가 받아온 값을 보기 쉽게 GUI로 만들 수 있
 
 ![스크린샷 2022-10-25 오후 4 43 26](https://user-images.githubusercontent.com/63188145/197713572-75f058a9-27f7-4f9b-bfd0-5706945b80dc.png)
 
+이제 오른쪽에 보면 Dashboard 탭에 Tabs&Links라는 창이 있는데 이 부분은 Dashboard에 배치를 하는 부분이다.
+
+현재 상태는 Home이라는 탭에 Temperature라는 그룹과 Humidity라는 그룹으로 나누었고, 그 안에 노드들을 나열했다.
+
+![스크린샷 2022-10-25 오후 4 46 55](https://user-images.githubusercontent.com/63188145/197714310-29c5b29b-f5be-48cc-b249-620277dd54ac.png)
+
+이렇게 온도와 습도를 그룹으로 분리시킨 이유는 한 그룹 내에 있으면 요소들이 종방향으로 나열이 되는데, 온습도를 같은 그룹에 놓으면 가독성이 떨어지기 때문에 그룹을 나누었다.
+
+결과화면은 아래와 같다.
+
+![스크린샷 2022-10-25 오후 4 51 02](https://user-images.githubusercontent.com/63188145/197715249-c6f43473-b888-4fdd-98db-a0f9c9e8e356.png)
+
