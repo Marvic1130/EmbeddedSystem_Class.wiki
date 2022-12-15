@@ -57,5 +57,4 @@ haar cascade를 이용한 얼굴인식은 마스크를 착용하면 얼굴로 �
 
 ***
 
-### 이전, 다음글
 > 다음 [개인 프로젝트: 1차시 Raspberry Pi에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-1차시-Raspberry-Pi-에-OpenCv-설치하기)
