@@ -46,3 +46,97 @@ Raspberry Pi에 OpenCv 를 pip install opencv-python으로 설치를 하면 impo
 ``` sudo apt-get install -y libv4l-dev v4l-utils ```										
 
 ``` sudo apt-get install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev ```
+
+![스크린샷 2022-12-15 오후 4 01 33](https://user-images.githubusercontent.com/63188145/207794368-9a9613e5-9ff7-453c-84f2-d6b243ac691e.png)
+
+### 3. OpenCv GUI 환경설치
+
+``` sudo apt-get install -y libgtk2.0-dev ```
+
+``` sudo apt-get install -y libgtk-3-dev ```
+
+``` sudo apt-get install -y libqt4-dev ```
+
+### 4. OpenGL 지원패키지 설치
+
+``` sudo apt-get install -y mesa-utils libgl1-mesa-dri libgtkgl2.0-dev libgtkglext1-dev ```
+
+### 5. 파이썬에 필요한 OpenCV관련 패키지 설치
+
+``` sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev ```
+
+``` sudo apt-get install -y python2.7-dev python3-dev python-numpy python3-numpy ```
+
+### 6. home디렉터리에 새로운 디렉터리 생성 후 이동
+
+``` mkdir opencv ```
+
+``` cd opencv ```
+
+### 7. opencv 필요 패키지 다운로드 및 압축해제
+
+작성일 기준으로 최신버전은 4.6.0 이다.
+
+opencv 설치패키지 다운로드(4.6.0 버전)
+
+``` wget -O opencv.zip https://github.com/opencv/opencv/archive/4.6.0.zip ```
+
+![스크린샷 2022-12-15 오후 4 17 34](https://user-images.githubusercontent.com/63188145/207797082-26dd6974-0cf1-4d5e-862c-c525be27d13f.png)
+
+opencv_contrib 설치패키지 다운로드(4.6.0 버전)
+
+``` wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/4.6.0.zip ```
+
+![스크린샷 2022-12-15 오후 4 18 12](https://user-images.githubusercontent.com/63188145/207797200-215369bf-b703-4d7e-8623-3b576a334d82.png)
+
+압축 해제
+
+``` unzip opencv.zip ```
+
+``` unzip opencv_contrib.zip ```
+
+ls로 폴더 확인
+
+` ls `
+
+![스크린샷 2022-12-15 오후 4 20 29](https://user-images.githubusercontent.com/63188145/207797615-a671c3ef-a381-4b7c-8bdc-d14ec1fb3172.png)
+
+### 8. 압축을 푼 디렉터리로 이동하여 build 디렉터리 생성 후 이동
+
+` cd opencv-4.6.0`
+
+` mkdir build `
+
+` cd build `
+
+![스크린샷 2022-12-15 오후 4 25 16](https://user-images.githubusercontent.com/63188145/207798522-c607b1f7-4549-4b45-b959-db0b77efebc5.png)
+
+### 9. 해당 디렉터리에서 OpenCV 컴파일 설정하기
+
+```
+cmake -D CMAKE_BUILD_TYPE=RELEASE \
+-D CMAKE_INSTAL_PREFIX=/usr/local  ?\
+-D WITH_TBB=OFF  ?\
+-D WITH_IPP=OFF  ?\
+-D WITH_1394=OFF  ?\
+-D BUILD_WITH_DEBUG_INFO=OFF  ?\
+-D BUILD_DOCS=OFF  ?\
+-D INSTALL_C_EXAMPLES=ON  ?\
+-D INSTALL_PYTHON_EXAMPLES=ON  ?\
+-D BUILD-EXAMPLES=OFF  ?\
+-D BUILD_TESTS=OFF  ?\
+-D BUILD_PERF_TESTS=OFF  ?\
+-D ENABLE_NEON=ON  ?\
+-D ENABLE_VFPV3=ON  ?\
+-D WITH_QT=OFF  ?\
+-D WITH_GTK=ON  ?\
+-D WITH_OPENGL=ON  ?\
+-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.6.0/modules  ?\
+-D WITH_V4L=ON  ?\
+-D WITH_FFMPEG=ON  ?\
+-D WITH_XINE=ON  ?\
+-D BUILD_NEW_PYTHON_SUPPORT=ON  ?\
+-D OPENCV_GENERATE_PKGCONFIG=ON ../
+```
+
+
