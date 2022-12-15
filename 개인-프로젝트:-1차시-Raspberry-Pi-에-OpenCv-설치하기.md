@@ -229,3 +229,8 @@ print(cv2.__version__)
 
 ```
 ![스크린샷 2022-12-15 오후 5 39 33](https://user-images.githubusercontent.com/63188145/207812460-799793f5-1259-4c18-acb1-6456abcde5d9.png)
+
+
+***
+
+> 이전: [개인-프로젝트:-0차시-개요-Ai-출입-관리-시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-0차시-개요-Ai-출입-관리-시스템) 
