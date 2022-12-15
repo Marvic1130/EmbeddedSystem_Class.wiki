@@ -194,3 +194,38 @@ control+x , y 로 저장
 ` sudo make install `
 
 ![스크린샷 2022-12-15 오후 5 27 40](https://user-images.githubusercontent.com/63188145/207810119-edf93593-6d2b-4474-83ff-b315afe6959e.png)
+
+### 14. OpenCV 라이브러리를 찾을 수 있도록 명령
+
+` sudo ldconfig `
+
+### 15 swap 원상복귀
+
+다시 100으로 바꾼다
+
+`  sudo nano /etc/dphys-swapfile `
+
+![스크린샷 2022-12-15 오후 5 36 21](https://user-images.githubusercontent.com/63188145/207811792-0f480fb5-6e0f-4ca8-a73e-e79944ef2e3b.png)
+
+` sudo /etc/init.d/dphys-swapfile restart `
+
+` free `
+
+![스크린샷 2022-12-15 오후 5 35 50](https://user-images.githubusercontent.com/63188145/207811689-9b184d55-cab3-4aad-b67b-0aa6c537fbf4.png)
+
+### 16 pip
+
+` sudo pip install opencv-python `
+
+### OpenCV 설치 확인
+
+아래의 코드로 Opencv가 잘 설치가 되었는지 확인한다
+
+```python
+
+import cv2
+
+print(cv2.__version__)
+
+```
+![스크린샷 2022-12-15 오후 5 39 33](https://user-images.githubusercontent.com/63188145/207812460-799793f5-1259-4c18-acb1-6456abcde5d9.png)
