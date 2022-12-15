@@ -139,4 +139,58 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D OPENCV_GENERATE_PKGCONFIG=ON ../
 ```
 
+![스크린샷 2022-12-15 오후 5 14 04](https://user-images.githubusercontent.com/63188145/207807335-5f53488c-95b9-4dbb-853f-fde232aabe12.png)
 
+![스크린샷 2022-12-15 오후 4 55 05](https://user-images.githubusercontent.com/63188145/207803940-5a6bdcaa-a5d5-4e57-ba30-b5d38e2f0f48.png)
+
+### 10. Swap 멀티코어 사용, 메모리 부족 대비
+
+nano 편집기로 해당 파일을 연다
+
+` sudo nano /etc/dphys-swapfile `
+
+![스크린샷 2022-12-15 오후 5 15 38](https://user-images.githubusercontent.com/63188145/207807601-3bc432f6-abb5-46f4-aa4f-58ed643da969.png)
+
+기존의 것은 주석처리하고 사이즈를 20배(2048)으로 늘린다.
+
+```
+#...
+# CONF_SWAPSIZE=100
+CONF_SWAPSIZE=2048		// <= 메모리를 20배 확장
+...
+```
+
+![스크린샷 2022-12-15 오후 5 16 57](https://user-images.githubusercontent.com/63188145/207807880-c8257f34-50ff-4917-add8-03a4e91070c7.png)
+
+control+x , y 로 저장
+
+### 11. 변경한 SWAP 업데이트
+
+이전 메모리 확인
+` free `										
+
+스왑실행
+` sudo /etc/init.d/dphys-swapfile restart `
+
+이후 메모리 확인
+` free `
+
+![스크린샷 2022-12-15 오후 5 22 04](https://user-images.githubusercontent.com/63188145/207808942-bae92d05-9464-43ef-8d7c-2befc8b1e778.png)
+
+### 12. 컴파일 실행
+
+이 과정은 약 2시간 이상 걸릴 수 있는 작업이다.
+
+` make `
+
+![스크린샷 2022-12-15 오후 5 23 43](https://user-images.githubusercontent.com/63188145/207809274-ca7586ab-5fd8-4c1e-bcc0-cf7e5bed6d5c.png)
+
+이때 중간에 라즈베리파이의 전원을 끄거나 프로세스를 종료한 후 다시 컴파일하면 중간에 에러가 날 수 있다.
+
+100%가 다 차면 완료
+
+### 13. 컴파일 결과물을 설치
+
+` sudo make install `
+
+![스크린샷 2022-12-15 오후 5 27 40](https://user-images.githubusercontent.com/63188145/207810119-edf93593-6d2b-4474-83ff-b315afe6959e.png)
