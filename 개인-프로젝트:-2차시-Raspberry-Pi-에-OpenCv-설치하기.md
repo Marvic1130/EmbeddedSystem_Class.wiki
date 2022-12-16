@@ -19,9 +19,9 @@ OpenCv는 C++을 직접 활용하기보다 파이썬으로 랩핑하여 사용�
 
 일반적인 PC에서 OpenCv를 설치하는 방법은 아래 명령어를 입력하면 된다.
 
-``` pip install opencv-python ```
+` pip install opencv-python `
 
-``` pip install opencv-contrib-python ```
+` pip install opencv-contrib-python `
 
 ## Raspberry Pi 에 OpenCv 설치하기
 
@@ -31,61 +31,63 @@ Raspberry Pi에 OpenCv 를 pip install opencv-python으로 설치를 하면 impo
 
 ### 1. apt-get 패치
 
-``` sudo apt-get update ```
+` sudo apt-get update `
 
-``` sudo apt-get upgrade ```
+` sudo apt-get upgrade `
 
 ### 2. 컴파일링을 위한 패키지 설치
 
-``` sudo apt-get install -y build-essential cmake ```
+` sudo apt-get install -y build-essential cmake `
 
-``` sudo apt-get install -y libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev	```
+` sudo apt-get install -y libjpeg-dev libtiff5-dev libjasper-dev libpng12-dev	`
 
-``` sudo apt-get install -y libavcodec-dev libavformat-dev libswscale-dev libxvidcore-dev libx264-dev libxine2-dev ```	
+` sudo apt-get install -y libavcodec-dev libavformat-dev libswscale-dev libxvidcore-dev libx264-dev libxine2-dev `	
 
-``` sudo apt-get install -y libv4l-dev v4l-utils ```										
+` sudo apt-get install -y libv4l-dev v4l-utils `									
 
-``` sudo apt-get install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev ```
+` sudo apt-get install -y libgstreamer1.0-dev libgstreamer-plugins-base1.0-dev `
 
 ![스크린샷 2022-12-15 오후 4 01 33](https://user-images.githubusercontent.com/63188145/207794368-9a9613e5-9ff7-453c-84f2-d6b243ac691e.png)
 
 ### 3. OpenCv GUI 환경설치
 
-``` sudo apt-get install -y libgtk2.0-dev ```
+` sudo apt-get install -y libgtk2.0-dev `
 
-``` sudo apt-get install -y libgtk-3-dev ```
+` sudo apt-get install -y libgtk-3-dev `
 
-``` sudo apt-get install -y libqt4-dev ```
+` sudo apt-get install -y libqt4-dev `
 
 ### 4. OpenGL 지원패키지 설치
 
-``` sudo apt-get install -y mesa-utils libgl1-mesa-dri libgtkgl2.0-dev libgtkglext1-dev ```
+` sudo apt-get install -y mesa-utils libgl1-mesa-dri libgtkgl2.0-dev libgtkglext1-dev `
 
 ### 5. 파이썬에 필요한 OpenCV관련 패키지 설치
 
-``` sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev ```
+` sudo apt-get install -y libatlas-base-dev gfortran libeigen3-dev `
 
-``` sudo apt-get install -y python2.7-dev python3-dev python-numpy python3-numpy ```
+` sudo apt-get install -y python2.7-dev python3-dev python-numpy python3-numpy `
 
 ### 6. home디렉터리에 새로운 디렉터리 생성 후 이동
 
-``` mkdir opencv ```
+` mkdir opencv `
 
-``` cd opencv ```
+` cd opencv `
 
 ### 7. opencv 필요 패키지 다운로드 및 압축해제
 
-작성일 기준으로 최신버전은 4.6.0 이다.
+파이썬 3.7버전과 호환성 문제로 최신버전이 아닌 4.3버전을 설치한다.
 
-opencv 설치패키지 다운로드(4.6.0 버전)
+(예시 이미지에서는 최신버전인 4.6을 설치했지만 코드는 4.3버전 설치방법이다)
 
-``` wget -O opencv.zip https://github.com/opencv/opencv/archive/4.6.0.zip ```
+opencv 설치패키지 다운로드(4.3.0 버전)
+
+` wget -O opencv.zip https://github.com/opencv/opencv/archive/4.3.0.zip `
 
 ![스크린샷 2022-12-15 오후 4 17 34](https://user-images.githubusercontent.com/63188145/207797082-26dd6974-0cf1-4d5e-862c-c525be27d13f.png)
 
-opencv_contrib 설치패키지 다운로드(4.6.0 버전)
+opencv_contrib 설치패키지 다운로드(4.3.0 버전)
 
-``` wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/4.6.0.zip ```
+` wget -O opencv_contrib.zip https://github.com/opencv/opencv_contrib/archive/4.3.0.zip `
 
 ![스크린샷 2022-12-15 오후 4 18 12](https://user-images.githubusercontent.com/63188145/207797200-215369bf-b703-4d7e-8623-3b576a334d82.png)
 
@@ -103,7 +105,7 @@ ls로 폴더 확인
 
 ### 8. 압축을 푼 디렉터리로 이동하여 build 디렉터리 생성 후 이동
 
-` cd opencv-4.6.0`
+` cd opencv-4.3.0`
 
 ` mkdir build `
 
@@ -131,7 +133,7 @@ cmake -D CMAKE_BUILD_TYPE=RELEASE \
 -D WITH_QT=OFF  ?\
 -D WITH_GTK=ON  ?\
 -D WITH_OPENGL=ON  ?\
--D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.6.0/modules  ?\
+-D OPENCV_EXTRA_MODULES_PATH=../../opencv_contrib-4.3.0/modules  ?\
 -D WITH_V4L=ON  ?\
 -D WITH_FFMPEG=ON  ?\
 -D WITH_XINE=ON  ?\
