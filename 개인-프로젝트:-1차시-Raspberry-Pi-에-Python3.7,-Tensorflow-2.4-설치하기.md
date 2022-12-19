@@ -1,0 +1,44 @@
+#  Raspberry Pi 에 Python3.7, Tensorflow 2.4 설치하기
+
+## 1. 빌드에 필요한 툴 설치하기
+
+### 1-1 apt-get update
+`sudo apt-get update -y`
+
+### 1-2 툴 설치
+`sudo apt-get install build-essential tk-dev libncurses5-dev libncursesw5-dev libreadline6-dev libdb5.3-dev libgdbm-dev libsqlite3-dev libssl-dev libbz2-dev libexpat1-dev liblzma-dev zlib1g-dev libffi-dev -y`
+
+패키지 중 하나를 찾을 수 없는 경우 최신 버전 번호(eg. libdb5.3-dev 대신 libdb5.4-dev)를 사용하면 된다.
+
+## 2. Python 3.7 설치
+
+### 2-1 Python 3.7 다운로드
+
+`wget https://www.python.org/ftp/python/3.7.6/Python-3.7.6.tar.xz`
+
+<img width="755" alt="스크린샷 2022-12-19 오후 4 58 41" src="https://user-images.githubusercontent.com/63188145/208375630-dc7355da-60f7-41b4-9aae-96fd68c3933a.png">
+
+### 2-2 압축 해제 및 이동
+
+`tar xf Python-3.7.6.tar.xz`
+
+`cd Python-3.7.6`
+
+<img width="664" alt="스크린샷 2022-12-19 오후 5 02 51" src="https://user-images.githubusercontent.com/63188145/208376460-4a917dc4-99f9-4270-8e35-ce5921ccf82f.png">
+
+### 2-3 컴파일
+
+`./configure`
+
+<img width="632" alt="스크린샷 2022-12-19 오후 5 04 32" src="https://user-images.githubusercontent.com/63188145/208376755-5e16bea5-c0c8-43f0-bd66-2c46443e3fa2.png">
+
+`make -j 4`
+
+<img width="779" alt="스크린샷 2022-12-19 오후 5 06 16" src="https://user-images.githubusercontent.com/63188145/208377016-6e95eda8-1d36-41f8-9293-1ead0bcd3850.png">
+
+이 과정에서 약 1시간정도 소요된다.
+
+
+### 2-4 설치
+
+`sudo make altinstall`
