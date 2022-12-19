@@ -109,3 +109,5 @@ Linux, Mac OS: `ifconfig`
 그다음 실행하면 아래와같이 캠이 정상적으로 스트리밍되는것을 볼 수있다.
 
 <img width="1948" alt="스크린샷 2022-12-20 오전 2 00 29" src="https://user-images.githubusercontent.com/63188145/208479677-e372e8bd-f05c-43b8-b385-4cbacacfd7cf.png">
+
+## 얼굴인식
