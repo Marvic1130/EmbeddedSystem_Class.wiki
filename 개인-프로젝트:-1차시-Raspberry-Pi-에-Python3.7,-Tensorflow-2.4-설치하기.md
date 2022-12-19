@@ -86,6 +86,6 @@ print(tf.__version__)
 
 ***
 
->> 이전: [개인 프로젝트: 0차시 개요 Ai 출입 관리 시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-0차시-개요-Ai-출입-관리-시스템)  
+> 이전: [개인 프로젝트: 0차시 개요 Ai 출입 관리 시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-0차시-개요-Ai-출입-관리-시스템)  
 
-다음: [개인 프로젝트: 2차시 Raspberry Pi 에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-2차시-Raspberry-Pi-에-OpenCv-설치하기)
+> 다음: [개인 프로젝트: 2차시 Raspberry Pi 에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-2차시-Raspberry-Pi-에-OpenCv-설치하기)
