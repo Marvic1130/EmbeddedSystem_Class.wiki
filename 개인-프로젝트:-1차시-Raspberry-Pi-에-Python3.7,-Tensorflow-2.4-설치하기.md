@@ -57,14 +57,17 @@
 
 `sudo pip install --upgrade pip setuptools wheel`
 
+<img width="786" alt="스크린샷 2022-12-19 오후 6 01 12" src="https://user-images.githubusercontent.com/63188145/208387623-c95ab358-6d3a-4f07-91bf-c92d425e5c1a.png">
+
 ### 설치
 
 `pip3 install https://github.com/lhelontra/tensorflow-on-arm/releases/download/v2.4.0/tensorflow-2.4.0-cp37-none-linux_aarch64.whl`
+
+<img width="789" alt="스크린샷 2022-12-19 오후 6 06 12" src="https://user-images.githubusercontent.com/63188145/208388568-df66a9d0-9531-4931-8016-1a35e228f3a5.png">
 
 만약 에러가 발생한다면 아래의 명령어를 실행한 후 다시 설치한다.
 
 `sudo apt-get install libatlas-base-dev`
 
 `sudo apt-get install libhdf5-dev`
-
 
