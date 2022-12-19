@@ -38,7 +38,33 @@
 
 이 과정에서 약 1시간정도 소요된다.
 
+<img width="760" alt="스크린샷 2022-12-19 오후 5 35 41" src="https://user-images.githubusercontent.com/63188145/208382524-8054ab2b-e06e-4d5a-a392-fc02dba8dd2b.png">
+
+위와같은 메세지가 출력되면 설치 완료
 
 ### 2-4 설치
 
 `sudo make altinstall`
+
+### 2-5 python 3.9 삭제
+
+`sudo apt auto remove python3`
+
+
+## 3. TensorFlow 2.4 설치
+
+### 3-1 wheel 업그레이드
+
+`sudo pip install --upgrade pip setuptools wheel`
+
+### 설치
+
+`pip3 install https://github.com/lhelontra/tensorflow-on-arm/releases/download/v2.4.0/tensorflow-2.4.0-cp37-none-linux_aarch64.whl`
+
+만약 에러가 발생한다면 아래의 명령어를 실행한 후 다시 설치한다.
+
+`sudo apt-get install libatlas-base-dev`
+
+`sudo apt-get install libhdf5-dev`
+
+
