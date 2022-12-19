@@ -59,7 +59,7 @@
 
 <img width="786" alt="스크린샷 2022-12-19 오후 6 01 12" src="https://user-images.githubusercontent.com/63188145/208387623-c95ab358-6d3a-4f07-91bf-c92d425e5c1a.png">
 
-### 설치
+### 3-2 설치
 
 `pip3 install https://github.com/lhelontra/tensorflow-on-arm/releases/download/v2.4.0/tensorflow-2.4.0-cp37-none-linux_aarch64.whl`
 
@@ -71,3 +71,15 @@
 
 `sudo apt-get install libhdf5-dev`
 
+### 3-3 설치확인
+
+아래 코드를 입력하여 설치가 잘 되었는지 확인한다.
+
+```python
+
+import tensorflow as tf
+
+print(tf.__version__)
+
+```
+<img width="682" alt="스크린샷 2022-12-19 오후 6 10 09" src="https://user-images.githubusercontent.com/63188145/208389345-3feb11d8-542d-407e-8276-87b8ef5b1632.png">
