@@ -1,2 +1,82 @@
 # Raspberry Pi 로 얼굴인식하기
 
+## Cam test
+
+캠이 재대로 나오는지 확인하기위해 CamTest.py를 작성한다.
+
+### Raspberry pi 캠 설정하기
+
+이번 프로젝트에서 사용할 캠은 라즈베리파이 보드에 연결하는 기본 캠을 사용할 예정이다.
+
+![IMG_0444](https://user-images.githubusercontent.com/63188145/208422821-076dd385-1ded-4269-a669-81b52466fe24.jpg)
+
+먼저 아래의 명령어를 입력하여 설정에 들어간다.
+
+`sudo raspi-config`
+
+![스크린샷 2022-12-19 오후 9 14 19](https://user-images.githubusercontent.com/63188145/208423840-096a0b4f-9d08-43f5-97e1-b572c34333f6.png)
+
+3. Interface Options 을 선택한다.
+
+![스크린샷 2022-12-19 오후 9 15 10](https://user-images.githubusercontent.com/63188145/208423996-9cbfd4b2-6986-499f-b2f1-514b5a20b88d.png)
+
+I1 Legacy Camera Enable/disable legacy camera support 를 누른 후 yes(enable) 선택
+
+![스크린샷 2022-12-19 오후 9 17 31](https://user-images.githubusercontent.com/63188145/208424476-d52c247e-4a46-4ec1-a609-6789837a104d.png)
+
+![스크린샷 2022-12-19 오후 9 19 04](https://user-images.githubusercontent.com/63188145/208424625-1838ead1-7dcc-4bd9-bcce-8ba96916f75f.png)
+
+그 다음 Finish 를 누르면 Reboot를 할거냐고 물어보는데 yes 를 선택하여 Reboot 한다.
+
+![스크린샷 2022-12-19 오후 9 23 39](https://user-images.githubusercontent.com/63188145/208425435-51afab69-b105-4c07-9d52-dfe91e6c3c8c.png)
+
+Reboot가 완료되었다면 아래 코드를 실행하여 카메라가 실행되는지 확인한다.
+
+``` python
+
+import numpy as np
+import cv2
+
+if __name__ == '__main__':
+    cap = cv2.VideoCapture(0)
+    cap.set(3, 640)  # set Width
+    cap.set(4, 480)  # set Height
+
+    while (True):
+        ret, frame = cap.read()
+        # gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
+
+        cv2.imshow('frame', frame)
+        # cv2.imshow('gray', gray)
+
+        k = cv2.waitKey(30) & 0xff
+        if k == 27:  # press 'ESC' to quit
+            break
+    cap.release()
+    cv2.destroyAllWindows()
+
+
+```
+
+코드 내에 주석처리한 부분은 흑백영상을 출력하는 코드이다.
+
+![스크린샷 2022-12-19 오후 9 28 17](https://user-images.githubusercontent.com/63188145/208426223-cde7f7c2-9a56-4596-a80f-b405d0c300b2.png)
+
+## 소켓 통신
+
+### 소켓 통신을 사용하는 이유
+
+만들려고하는 프로그램은 opencv를 이용하여 얻어온 영상에서 얼굴을 인식한 후, 인식한 얼굴을 머신러닝을 이용하여 누구인지를 판별하는 프로그램인데 라즈베리파이 안에서 얼굴인식과 머신러닝을 사용하기에는 성능이 부족하여 Server에서 얼굴인식과 머신러닝을 수행한 후 결과값을 Client(라즈베리파이)로 넘겨주는 방법을 사용하려한다.
+
+### 소켓 설치
+
+아래 명령어를 사용하여 apt-get을 update,  upgrade한다.
+
+`sudo apt-get update`
+
+`sudo apt-get upgrade`
+
+아래 명령어를 입력하여 socket을 설치한다.
+
+`sudo apt-get install socket`
+
