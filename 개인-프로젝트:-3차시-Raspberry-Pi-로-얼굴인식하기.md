@@ -118,12 +118,11 @@ Linux, Mac OS: `ifconfig`
 
 이 프로젝트에서는 OpenCv 얼굴 특징점 추출 알고리즘으로 사람 얼굴에 마스크 이미지를 씌운 후 얼굴로 인식할 수 있도록 학습시킨 모델을 사용하였다.
 
-<img width="463" alt="스크린샷 2022-12-20 오전 3 22 45" src="https://user-images.githubusercontent.com/63188145/208493760-16abd154-398c-44e2-8a1d-5df68c9c8d6c.png">
-
-
 <img width="224" alt="스크린샷 2022-12-20 오전 3 23 24" src="https://user-images.githubusercontent.com/63188145/208493846-5c3dd44c-1835-436f-9d27-fdf787770895.png">
 
 <img width="225" alt="스크린샷 2022-12-20 오전 3 23 35" src="https://user-images.githubusercontent.com/63188145/208493879-68b36d39-f057-4ba3-b5a4-916c49b1aa07.png">
+
+<img width="463" alt="스크린샷 2022-12-20 오전 3 22 45" src="https://user-images.githubusercontent.com/63188145/208493760-16abd154-398c-44e2-8a1d-5df68c9c8d6c.png">
 
 ### 얼굴인식 실행
 
