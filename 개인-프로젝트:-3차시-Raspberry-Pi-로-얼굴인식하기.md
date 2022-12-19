@@ -1,6 +1,6 @@
 # Raspberry Pi 로 얼굴인식하기
 
-## Cam test
+## Cam Test
 
 캠이 재대로 나오는지 확인하기위해 CamTest.py를 작성한다.
 
@@ -80,3 +80,32 @@ if __name__ == '__main__':
 
 `sudo apt-get install socket`
 
+### 라즈베리파이 캠 Socket통신으로 스트리밍
+
+[FaceDetector_Server/server.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/FaceDetector_Server/server.py) 코드를 서버컴퓨터에서 실행한다.
+
+<img width="2032" alt="스크린샷 2022-12-20 오전 1 49 41" src="https://user-images.githubusercontent.com/63188145/208477550-36924fc5-115f-4778-8aa0-d94df56b15c8.png">
+
+[FaceDetector_Client/main.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/FaceDetector_Client/main.py) 코드를 라즈베리파이에서 실행한다.
+
+이때 주의해야할 사항은 s.connect 내부 튜플에서 서버컴퓨터의 ip를 입력해야한다.
+
+![스크린샷 2022-12-20 오전 1 52 23](https://user-images.githubusercontent.com/63188145/208478087-6e12b872-2701-47e9-a4d4-a2f3db629439.png)
+
+서버 컴퓨터의 ip를 알아내는 방법은 아래와 같다.
+
+Windows: `ipconfig`
+
+Linux, Mac OS: `ifconfig`
+
+192.168로 시작하는 ip를 찾으면 된다.
+
+<img width="116" alt="스크린샷 2022-12-20 오전 1 57 15" src="https://user-images.githubusercontent.com/63188145/208479022-e3e1559d-4198-44a2-baee-eb05f4e58d6f.png">
+
+아래 사진은 라즈베리파이에서 ifconfig 한 결과
+
+<img width="857" alt="스크린샷 2022-12-20 오전 1 57 58" src="https://user-images.githubusercontent.com/63188145/208479172-794ef215-e7d6-46db-bbc4-16ef4bd70310.png">
+
+그다음 실행하면 아래와같이 캠이 정상적으로 스트리밍되는것을 볼 수있다.
+
+<img width="1948" alt="스크린샷 2022-12-20 오전 2 00 29" src="https://user-images.githubusercontent.com/63188145/208479677-e372e8bd-f05c-43b8-b385-4cbacacfd7cf.png">
