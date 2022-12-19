@@ -82,11 +82,11 @@ if __name__ == '__main__':
 
 ### 라즈베리파이 캠 Socket통신으로 스트리밍
 
-[FaceDetector_Server/server.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/FaceDetector_Server/server.py) 코드를 서버컴퓨터에서 실행한다.
+[Project/FaceDetector_Server/Test/Server.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Project/FaceDetector_Server/Test/Server.py) 코드를 서버컴퓨터에서 실행한다.
 
 <img width="2032" alt="스크린샷 2022-12-20 오전 1 49 41" src="https://user-images.githubusercontent.com/63188145/208477550-36924fc5-115f-4778-8aa0-d94df56b15c8.png">
 
-[FaceDetector_Client/main.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/FaceDetector_Client/main.py) 코드를 라즈베리파이에서 실행한다.
+[Project/FaceDetector_Client/main.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Project/FaceDetector_Client/main.py) 코드를 라즈베리파이에서 실행한다.
 
 이때 주의해야할 사항은 s.connect 내부 튜플에서 서버컴퓨터의 ip를 입력해야한다.
 
