@@ -83,3 +83,6 @@ print(tf.__version__)
 
 ```
 <img width="682" alt="스크린샷 2022-12-19 오후 6 10 09" src="https://user-images.githubusercontent.com/63188145/208389345-3feb11d8-542d-407e-8276-87b8ef5b1632.png">
+
+***
+다음: > [개인 프로젝트: 2차시 Raspberry Pi 에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-2차시-Raspberry-Pi-에-OpenCv-설치하기)
