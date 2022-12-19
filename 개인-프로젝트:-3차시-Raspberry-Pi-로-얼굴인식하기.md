@@ -111,3 +111,22 @@ Linux, Mac OS: `ifconfig`
 <img width="1948" alt="스크린샷 2022-12-20 오전 2 00 29" src="https://user-images.githubusercontent.com/63188145/208479677-e372e8bd-f05c-43b8-b385-4cbacacfd7cf.png">
 
 ## 얼굴인식
+
+### 얼굴인식 알고리즘
+
+얼굴인식 알고리즘으로 대표적으로 **_Haar Cascade_** 라는 머신러닝 기반 알고리즘을 사용하는데 이것의 단점은 마스크를 착용하면 얼굴을 정상적으로 인식할 수 없다는 점이다.
+
+이 프로젝트에서는 OpenCv 얼굴 특징점 추출 알고리즘으로 사람 얼굴에 마스크 이미지를 씌운 후 얼굴로 인식할 수 있도록 학습시킨 모델을 사용하였다.
+
+<img width="463" alt="스크린샷 2022-12-20 오전 3 22 45" src="https://user-images.githubusercontent.com/63188145/208493760-16abd154-398c-44e2-8a1d-5df68c9c8d6c.png">
+
+<img width="224" alt="스크린샷 2022-12-20 오전 3 23 24" src="https://user-images.githubusercontent.com/63188145/208493846-5c3dd44c-1835-436f-9d27-fdf787770895.png">
+
+<img width="225" alt="스크린샷 2022-12-20 오전 3 23 35" src="https://user-images.githubusercontent.com/63188145/208493879-68b36d39-f057-4ba3-b5a4-916c49b1aa07.png">
+
+
+Server에서 [Project/FaceDetector_Server/Server.py](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Project/FaceDetector_Server/Server.py)를 실행시킨다.
+
+Client(Raspberry Pi)는 [위에서 사용한 코드](https://github.com/Marvic1130/EmbeddedSystem_Class/blob/main/Project/FaceDetector_Client/main.py) 를 실행시킨다.
+
+그러면 아래와 같은 결과를 얻을 수 있다.
