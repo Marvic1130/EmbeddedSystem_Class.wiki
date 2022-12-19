@@ -235,4 +235,3 @@ print(cv2.__version__)
 
 ***
 
-> 이전: [개인 프로젝트: 0차시 개요 Ai 출입 관리 시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-0차시-개요-Ai-출입-관리-시스템) 
