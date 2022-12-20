@@ -132,6 +132,8 @@ Client(Raspberry Pi)는 [위에서 사용한 코드](https://github.com/Marvic11
 
 그러면 아래와 같은 결과를 얻을 수 있다.
 
+![스크린샷 2022-12-20 오후 3 20 29](https://user-images.githubusercontent.com/63188145/208597487-f336a068-af79-4ef2-8490-62e05f9ddfed.png)
+
 ## 코드
 
 ### Client
