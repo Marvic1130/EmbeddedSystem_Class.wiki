@@ -498,3 +498,8 @@ if __name__ == '__main__':
 ## 결과
 
 ![스크린샷 2022-12-20 오후 9 13 57](https://user-images.githubusercontent.com/63188145/208664716-f2bb21c9-c4a4-4463-93b7-04f0577d7209.png)
+
+
+***
+
+> 이전: [개인 프로젝트: 3차시 Raspberry Pi 로 얼굴인식하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-3차시-Raspberry-Pi-로-얼굴인식하기)
