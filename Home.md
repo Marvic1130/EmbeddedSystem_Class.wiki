@@ -40,3 +40,17 @@ Ex: Chapter 04 == 4주차 실습 파일
 [라즈베리파이에 USB 카메라 연결해서 Node red에서 확인하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/Chapter-05.-라즈베리파이에-USB-카메라-연결해서-Node-red에서-확인하기)
 
 >코드 파일: [Chapter 07](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Chapter%2007)
+
+### 개인프로젝트 (12~15주차)
+
+[개인 프로젝트: 0차시 개요 Ai 출입 관리 시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-0%EC%B0%A8%EC%8B%9C-%EA%B0%9C%EC%9A%94-Ai-%EC%B6%9C%EC%9E%85-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C)
+
+[개인 프로젝트: 1차시 Raspberry Pi 에 Python3.7, Tensorflow 2.4 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-1%EC%B0%A8%EC%8B%9C-Raspberry-Pi-%EC%97%90-Python3.7,-Tensorflow-2.4-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+
+[개인 프로젝트: 2차시 Raspberry Pi 에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-2%EC%B0%A8%EC%8B%9C-Raspberry-Pi-%EC%97%90-OpenCv-%EC%84%A4%EC%B9%98%ED%95%98%EA%B8%B0)
+
+[개인 프로젝트: 3차시 Raspberry Pi 로 얼굴인식하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-3%EC%B0%A8%EC%8B%9C-Raspberry-Pi-%EB%A1%9C-%EC%96%BC%EA%B5%B4%EC%9D%B8%EC%8B%9D%ED%95%98%EA%B8%B0)
+
+[개인 프로젝트: 4차시 Raspberry Pi 로 사람 판별하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-4%EC%B0%A8%EC%8B%9C-Raspberry-Pi-%EB%A1%9C-%EC%82%AC%EB%9E%8C-%ED%8C%90%EB%B3%84%ED%95%98%EA%B8%B0)
+
+>코드파일: [Project](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Project)
