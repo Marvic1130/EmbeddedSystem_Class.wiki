@@ -304,3 +304,5 @@ if __name__ == '__main__':
 ***
 
 > 이전: [개인 프로젝트: 2차시 Raspberry Pi 에 OpenCv 설치하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-2차시-Raspberry-Pi-에-OpenCv-설치하기)
+
+> 다음: [개인 프로젝트: 4차시 Raspberry Pi 로 사람 판별하기](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/개인-프로젝트:-4차시-Raspberry-Pi-로-사람-판별하기)
