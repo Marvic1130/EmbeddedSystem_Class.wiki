@@ -41,6 +41,8 @@ Ex: Chapter 04 == 4주차 실습 파일
 
 >코드 파일: [Chapter 07](https://github.com/Marvic1130/EmbeddedSystem_Class/tree/main/Chapter%2007)
 
+***
+
 ### 개인프로젝트 (12~15주차)
 
 [개인 프로젝트: 0차시 개요 Ai 출입 관리 시스템](https://github.com/Marvic1130/EmbeddedSystem_Class/wiki/%EA%B0%9C%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8:-0%EC%B0%A8%EC%8B%9C-%EA%B0%9C%EC%9A%94-Ai-%EC%B6%9C%EC%9E%85-%EA%B4%80%EB%A6%AC-%EC%8B%9C%EC%8A%A4%ED%85%9C)
