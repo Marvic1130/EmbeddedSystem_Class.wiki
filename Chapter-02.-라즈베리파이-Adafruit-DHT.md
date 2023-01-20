@@ -22,9 +22,9 @@ Adafruit DHT를 사용하려면 먼저 라즈베리파이에 파이썬을 설치
 
 기존에 사용하던 Adafruit_DHT 라이브러리는 오래되어 라즈베리4 칩셋이 업데이트가 되어있지 않다.
 
-따라서 라즈베리4 이상의 기기는 `sudo pip3 install Adafruit_DHT` 명령어로 설치를 진행하면 DHT를 사용할 수 없게되고 adafruit-circuitypython-dht를 설치한다.
+따라서 라즈베리4 이상의 기기는 `sudo pip3 install Adafruit_DHT` 명령어로 설치를 진행하면 DHT를 사용할 수 없게되고 adafruit-circuitpython-dht를 설치한다.
 
-`sudo pip3 install adafruit-circuitypython-dht`
+`sudo pip3 install adafruit-circuitpython-dht`
 
 위에 명령어로 설치하면 아래 package가 설치된다.
 
